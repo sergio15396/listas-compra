@@ -22,8 +22,8 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $demo = User::query()->updateOrCreate(
-            ['email' => 'demo@listas.test'],
-            ['name' => 'Demo', 'password' => Hash::make('demo1234'), 'email_verified_at' => now()],
+            ['email' => 'admin@admin.com'],
+            ['name' => 'Admin', 'password' => Hash::make('admin'), 'email_verified_at' => now()],
         );
 
         $ana = User::query()->updateOrCreate(

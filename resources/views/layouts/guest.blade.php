@@ -140,7 +140,7 @@
             @if (request()->routeIs('login'))
                 <!-- CUENTA DE DEMOSTRACIÓN -->
                 <p class="mt-4 text-center" style="font-size:0.85rem; opacity:0.85;">
-                    ¿Solo quieres probarla? Entra con <strong>demo@listas.test</strong> / <strong>demo1234</strong>
+                    ¿Solo quieres probarla? Entra con <strong>admin@admin.com</strong> / <strong>admin</strong>
                 </p>
             @endif
 

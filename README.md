@@ -4,7 +4,7 @@ Aplicación web para organizar listas de la compra en grupo: categorías, produc
 
 **Demo:** https://listas-compra.onrender.com
 
-> Para probarla sin registrarte, entra con **demo@listas.test** / **demo1234**. La cuenta ya tiene una lista propia y otra compartida con un segundo usuario.
+> Para probarla sin registrarte, entra con **admin@admin.com** / **admin**. La cuenta ya tiene una lista propia y otra compartida con un segundo usuario.
 
 ## Funcionalidades
 
