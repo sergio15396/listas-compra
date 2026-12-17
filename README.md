@@ -2,7 +2,7 @@
 
 Aplicación web para organizar listas de la compra en grupo: categorías, productos que se marcan al comprarlos, comentarios y miembros con distintos permisos.
 
-**Demo:** próximamente en Render
+**Demo:** https://listas-compra.onrender.com
 
 > Para probarla sin registrarte, entra con **demo@listas.test** / **demo1234**. La cuenta ya tiene una lista propia y otra compartida con un segundo usuario.
 
