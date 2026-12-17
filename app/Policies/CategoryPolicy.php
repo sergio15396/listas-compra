@@ -1,0 +1,39 @@
+<?php
+
+namespace App\Policies;
+
+use App\Models\{User, ListModel, Category};
+
+class CategoryPolicy
+{
+    private function canEditList(User $user, ListModel $list): bool
+    {
+        if ($user->id === $list->id_user) return true;
+
+        $role = $list->members()
+            ->where('id_user', $user->id)
+            ->value('role');
+
+        return in_array($role, ['owner','editor']); 
+    }
+
+    public function createInList(User $user, ListModel $list): bool
+    {
+        return $this->canEditList($user, $list);
+    }
+
+    public function update(User $user, Category $category, ListModel $list): bool
+    {
+        return $this->canEditList($user, $list);
+    }
+
+    public function attachToList(User $user, ListModel $list): bool
+    {
+        return $this->canEditList($user, $list);
+    }
+
+    public function detachFromList(User $user, ListModel $list): bool
+    {
+        return $this->canEditList($user, $list);
+    }
+}
