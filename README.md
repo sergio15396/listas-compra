@@ -2,7 +2,7 @@
 
 Aplicación web para organizar listas de la compra en grupo: categorías, productos que se marcan al comprarlos, comentarios y miembros con distintos permisos.
 
-**Demo:** próximamente en Laravel Cloud
+**Demo:** próximamente en Render
 
 > Para probarla sin registrarte, entra con **demo@listas.test** / **demo1234**. La cuenta ya tiene una lista propia y otra compartida con un segundo usuario.
 
@@ -51,12 +51,11 @@ Si no están configuradas, el botón de Google no aparece y la app funciona solo
 php artisan test
 ```
 
-## Despliegue en Laravel Cloud
+## Despliegue
 
-1. **New application** → conecta este repositorio (rama `main`).
-2. Añade una base de datos (MySQL o Postgres) al entorno; Laravel Cloud inyecta las variables `DB_*`.
-3. **Build commands:** `composer install --no-dev --optimize-autoloader` y `npm ci && npm run build`.
-4. **Deploy commands:** `php artisan migrate --force` y `php artisan db:seed --force` (el seeder es idempotente: solo crea los datos de demostración la primera vez).
+El repo incluye `Dockerfile` y `render.yaml`: en Render, **New → Blueprint** con este repositorio (plan gratuito). El contenedor usa SQLite y, al arrancar (`docker/start.sh`), ejecuta las migraciones y el seeder de demostración, así que los datos vuelven al estado inicial cada vez que el servicio se reinicia o se duerme por inactividad.
+
+> En el plan gratuito, la primera carga tras un rato sin visitas puede tardar unos 30-50 segundos.
 
 ## Equipo
 
